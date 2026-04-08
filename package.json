@@ -1,0 +1,11 @@
+{
+  "name": "claude-guard",
+  "version": "1.0.0",
+  "description": "Filesystem sandbox for Claude Code — block writes outside your project directory",
+  "type": "module",
+  "bin": { "claude-guard": "./bin/cli.js" },
+  "keywords": ["claude", "claude-code", "sandbox", "security", "filesystem", "hooks"],
+  "author": "JacobiusMakes",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/JacobiusMakes/claude-guard" }
+}
